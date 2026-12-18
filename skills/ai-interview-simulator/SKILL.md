@@ -1,14 +1,7 @@
 ---
 name: ai-interview-simulator
-description: "Run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback. Mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện."
-metadata:
-  title: "AI Interview Simulator"
-  group: "Global Bilingual"
-  target_users: "Job Seekers, Students / Ứng viên, Sinh viên"
-  menu_categories:
-    - "Education"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Interview Simulator: Run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback. Mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện.
 ---
 
 # AI Interview Simulator
