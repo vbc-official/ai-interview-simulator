@@ -1,7 +1,7 @@
 ---
 name: ai-interview-simulator
 description: >-
-  Use when applying AI Interview Simulator: Run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback. Mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện.
+  Use when you need to run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback | Kích hoạt khi cần mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện.
 ---
 
 # AI Interview Simulator

@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-interview-simulator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback. Mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện. Target: Job Seekers, Students / Ứng viên, Sinh viên.",
+  "description": "Run realistic behavioral, technical, and case mock interviews with STAR rubrics and feedback | Mô phỏng phỏng vấn tuyển dụng thực tế theo vị trí kèm chấm điểm STAR và gợi ý cải thiện",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Practice a live, turn-by-turn mock interview for a specific job title, company, or internship",
